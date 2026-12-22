@@ -20,23 +20,26 @@ https://blog.cybozu.io/entry/joining-w3c
 そこで、毎月メンバーが興味を持った Web 標準に関する話題や、実際に標準化プロセスに関わることができた場合にはその報告などを 1 つの記事としてまとめ、紹介していきます。
 また、ここでは W3C に限らず、TC39 や WHATWG などの標準化団体のトピックについても扱います。
 
-## 執筆者及び推しトピック紹介
+:::message
+今月の執筆者は以下の 5 名です。
 
 - [Saji](https://x.com/sajikix)
   - 主にECMA402に関連するトピックを執筆
-  - 今月の推しトピックは「ECMA-402 should stop accepting language subtags with more than 3 letters」
+  - 今月の推しトピックは「[ECMA-402 should stop accepting language subtags with more than 3 letters](#%E3%80%90saji%E3%81%AE%E6%8E%A8%E3%81%97%E3%80%91ecma-402-should-stop-accepting-language-subtags-with-more-than-3-letters)」
 - [saku](https://x.com/sakupi01)
   - HTML, CSS に関連するトピックを執筆
-  - 今月の推しトピックは「Proposal: display-visibility property」
+  - 今月の推しトピックは「[Proposal: display-visibility property](#%E3%80%90saku-%E3%81%AE%E6%8E%A8%E3%81%97%E3%80%91%5Bcss-display-4%5D-proposal%3A-display-visibility-property)」
 - [mehm8128](https://x.com/mehm8128)
   - 主にアクセシビリティに関連するトピックを執筆
-  - 今月の推しトピックは「Add PC-Talker as an extended AT」
+  - 今月の推しトピックは「[Add PC-Talker as an extended AT](#%E3%80%90mehm8128%E3%81%AE%E6%8E%A8%E3%81%97%E3%80%91add-pc-talker-as-an-extended-at-by-mehm8128-%C2%B7-pull-request-%23419-%C2%B7-accessibilitysupported%2Fa11ysupport.io)」
 - [くらっち](https://x.com/kuracchi04)
   - 主にECMA262に関連するトピックを執筆
-  - 今月の推しトピックは「Bitwise Counting to stage 2」
+  - 今月の推しトピックは「[Bitwise Counting to stage 2](#%E3%80%90%E3%81%8F%E3%82%89%E3%81%A3%E3%81%A1%E3%81%AE%E6%8E%A8%E3%81%97%E3%80%91bitwise-counting-to-stage-2)」
 - [こばりょー](https://x.com/re00871489)
   - 主にDesign tokenに関連するトピックを執筆
-  - 今月の推しトピックは「Ambiguity in merged group structure」
+  - 今月の推しトピックは「[Ambiguity in merged group structure](#%E3%80%90%E3%81%93%E3%81%B0%E3%82%8A%E3%82%87%E3%83%BC%E3%81%AE%E6%8E%A8%E3%81%97%E3%80%91ambiguity-in-merged-group-structure)」
+
+:::
 
 ## HTML
 
